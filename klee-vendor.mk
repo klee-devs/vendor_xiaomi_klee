@@ -1107,6 +1107,7 @@ PRODUCT_PACKAGES += \
     APUWareUtilsAidlServer \
     android.frameworks.displayservice@1.0 \
     android.hardware.audio.core-impl-mediatek \
+    libnbaio_mono_compat \
     android.hardware.bluetooth.audio-impl-mediatek \
     android.hardware.security.keymint-V3-ndk-v36 \
     c2.dolby.client \
@@ -1263,6 +1264,7 @@ PRODUCT_PACKAGES += \
     libccci_util \
     libcmdl \
     libcmdl_ndk.mtk.vndk \
+    libcodec2_aidl_compat \
     libcodec2_aidl_prebuilt \
     libcodec2_fsr \
     libcodec2_mtk_c2store \
@@ -1531,6 +1533,10 @@ PRODUCT_PACKAGES += \
     libxlog \
     arm.graphics-V5-ndk \
     arm.mali.platform-V2-ndk \
+    chagallov13bultra_mipi_raw_IdxMgr \
+    chagallovx8000wide_mipi_raw_IdxMgr \
+    chagalls5kjn5tele_mipi_raw_IdxMgr \
+    chagalls5kkdsfront_mipi_raw_IdxMgr \
     goyaov13bultra_mipi_raw_IdxMgr \
     goyaov13bultra_mipi_raw_tuning \
     goyaovx8000wide_mipi_raw_IdxMgr \
@@ -2044,6 +2050,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.hardware.camera.synthetic-V1-ndk \
     vendor.xiaomi.hardware.camera.synthetic-impl \
     vendor.xiaomi.hardware.display.mihwcextension-V2-ndk \
+    vendor.xiaomi.hardware.fingerprintextension-V1-ndk \
     vendor.xiaomi.hardware.fx.tunnel-V1-ndk \
     vendor.xiaomi.hardware.mfidoca-V1-ndk \
     vendor.xiaomi.hardware.misys.core-V1-ndk \
@@ -2054,6 +2061,7 @@ PRODUCT_PACKAGES += \
     vendor.xiaomi.sensor.citsensorservice-V1-ndk \
     vpp_hdrmeta_handler_plugin \
     xiaomi.system.hypsys.common-V1-ndk \
+    libaed \
     libapuwareapusys_v2.mtk \
     libapuwarehmp.mtk \
     libapuwareutils_v2.mtk \
@@ -2427,6 +2435,10 @@ PRODUCT_PACKAGES += \
     vendor_lib64_hw_vulkan_mali_so \
     vendor_lib64_arm_graphics-V5-ndk_so \
     vendor_lib64_arm_mali_platform-V2-ndk_so \
+    vendor_lib64_chagallov13bultra_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagallovx8000wide_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagalls5kjn5tele_mipi_raw_IdxMgr_so \
+    vendor_lib64_chagalls5kkdsfront_mipi_raw_IdxMgr_so \
     vendor_lib64_goyaov13bultra_mipi_raw_IdxMgr_so \
     vendor_lib64_goyaov13bultra_mipi_raw_tuning_so \
     vendor_lib64_goyaovx8000wide_mipi_raw_IdxMgr_so \

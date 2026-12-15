@@ -108,6 +108,19 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+cc_library_shared {
+    name: "libnbaio_mono_compat",
+    owner: "xiaomi",
+    vendor: true,
+    srcs: [
+        "audio_compat/nbaio_mono_compat.S",
+    ],
+    shared_libs: [
+        "libnbaio_mono",
+    ],
+    compile_multilib: "64",
+}
+
 cc_prebuilt_library_shared {
     name: "android.hardware.audio.core-impl-mediatek",
     owner: "xiaomi",
@@ -120,6 +133,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/android.hardware.audio.core-impl-mediatek.so",
             ],
             shared_libs: [
+                "libnbaio_mono_compat",
                 "libaudioutils_shim",
                 "android.hardware.bluetooth.audio-V4-ndk",
                 "android.hardware.audio.core.sounddose-V2-ndk",
@@ -5026,6 +5040,42 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+}
+
+cc_library_shared {
+    name: "libcodec2_aidl_compat",
+    owner: "xiaomi",
+    vendor: true,
+    srcs: [
+        "codec2_compat/Codec2AidlCompat.cpp",
+    ],
+    cppflags: [
+        "-DUSE_IGBA_HAL_INTERFACE",
+    ],
+    cflags: [
+        "-Wno-deprecated-declarations",
+    ],
+    header_libs: [
+        "libcodec2_hidl_plugin_headers",
+        "libcodec2_internal",
+        "libcodec2_vndk_headers",
+    ],
+    include_dirs: [
+        "frameworks/av/media/codec2/hal/common/include",
+        "frameworks/av/media/codec2/core/include",
+        "frameworks/av/media/codec2/hal/plugin/internal",
+        "frameworks/native/libs/nativewindow/include",
+        "frameworks/native/libs/arect/include",
+        "hardware/libhardware/include",
+    ],
+    shared_libs: [
+        "android.hardware.media.c2-V1-ndk",
+        "libbinder_ndk",
+        "libcodec2_vndk",
+        "liblog",
+        "libnativewindow",
+    ],
+    compile_multilib: "64",
 }
 
 cc_prebuilt_library_shared {
@@ -13255,6 +13305,114 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagallov13bultra_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagallov13bultra_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagallovx8000wide_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagallovx8000wide_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagalls5kjn5tele_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagalls5kjn5tele_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "mt6899",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "chagalls5kkdsfront_mipi_raw_IdxMgr",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/mt6899/chagalls5kkdsfront_mipi_raw_IdxMgr.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -30788,6 +30946,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.xiaomi.hardware.fingerprintextension-V1-ndk",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.xiaomi.hardware.fingerprintextension-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.xiaomi.hardware.fx.tunnel-V1-ndk",
     owner: "xiaomi",
     strip: {
@@ -31060,6 +31243,36 @@ cc_prebuilt_library_shared {
     compile_multilib: "64",
     prefer: true,
     soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libaed",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libaed.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libselinux",
+                "libbase",
+                "libunwindstack",
+                "liblog",
+                "libz",
+                "libc",
+                "libdl",
+                "libm",
+                "libc++",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -40550,6 +40763,34 @@ install_symlink {
     soc_specific: true,
     installed_location: "lib64/arm.mali.platform-V2-ndk.so",
     symlink_target: "/vendor/lib64/mt6899/arm.mali.platform-V2-ndk.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagallov13bultra_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagallov13bultra_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagallov13bultra_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagallovx8000wide_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagallovx8000wide_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagallovx8000wide_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagalls5kjn5tele_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagalls5kjn5tele_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagalls5kjn5tele_mipi_raw_IdxMgr.so",
+}
+
+install_symlink {
+    name: "vendor_lib64_chagalls5kkdsfront_mipi_raw_IdxMgr_so",
+    soc_specific: true,
+    installed_location: "lib64/chagalls5kkdsfront_mipi_raw_IdxMgr.so",
+    symlink_target: "/vendor/lib64/mt6899/chagalls5kkdsfront_mipi_raw_IdxMgr.so",
 }
 
 install_symlink {

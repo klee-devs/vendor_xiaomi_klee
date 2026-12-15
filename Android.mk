@@ -15,7 +15,7 @@ $(call add-radio-file-sha1-checked,radio/connsys_wifi.img,c79cbec6a0fcaeef6b4f6a
 $(call add-radio-file-sha1-checked,radio/dpm.img,ccd520cb341ad7d3b0d98f39c92c7a0ce9b6a23f)
 $(call add-radio-file-sha1-checked,radio/gpueb.img,8363ff592d30c54a325b646256471188f549abfd)
 $(call add-radio-file-sha1-checked,radio/gz.img,bddaf6fbeb20bf7bb0b1bbff95ab2463f107e170)
-$(call add-radio-file-sha1-checked,radio/lk.img,8daa12bb697144e3e08e5af9cb29f94e66b174af)
+$(call add-radio-file-sha1-checked,radio/lk.img,ae951628080e601dca7eeb43fa253ace9a929677)
 $(call add-radio-file-sha1-checked,radio/logo.img,dfe50f00be248e380402c438ec0bf4e67536c087)
 $(call add-radio-file-sha1-checked,radio/mcf_ota.img,6d7871d0e214f15c7e5626290ddd898a64bd43f3)
 $(call add-radio-file-sha1-checked,radio/mcupm.img,bcf119fe639acf2a736a209377d708f51fd36e1c)

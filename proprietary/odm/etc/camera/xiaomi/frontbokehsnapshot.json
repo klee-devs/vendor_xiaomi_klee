@@ -98,7 +98,7 @@
                 "NodeInstance": "FilterInstance1"
             },
             {
-                "NodeName": "com.xiaomi.plugin.watermark",
+                "NodeName": "com.xiaomi.plugin.watermarkV2",
                 "NodeInstance": "WatermarkInstance0",
                 "NodeProperty":[
                     {
@@ -120,6 +120,10 @@
             {
                 "NodeName": "com.xiaomi.plugin.jpegrAggr",
                 "NodeInstance": "jpegrAggrInstance"
+            },
+            {
+                "NodeName": "com.xiaomi.plugin.jpegrAggr",
+                "NodeInstance": "jpegrAggrInstanceSharp"
             },
             {
                 "NodeName": "com.xiaomi.plugin.hwjpeg",
@@ -336,27 +340,8 @@
                 },
                 "DstPort": {
                     "PortId": 0,
-                    "NodeInstance": "WatermarkInstance0"
-                }
-            },
-            {
-                "SrcPort": {
-                    "PortId": 2,
-                    "NodeInstance": "WatermarkInstance0"
-                },
-                "DstPort": {
-                    "PortId": 3,
-                    "NodeInstance": "jpegrAggrInstance"
-                }
-            },
-            {
-                "SrcPort": {
-                    "PortId": 3,
-                    "NodeInstance": "WatermarkInstance0"
-                },
-                "DstPort": {
-                    "PortId": 4,
-                    "NodeInstance": "jpegrAggrInstance"
+                    "NodeInstance": "WatermarkInstance0",
+                    "BufferType": "Gralloc"
                 }
             },
             {
@@ -373,6 +358,17 @@
                 "SrcPort": {
                     "PortId": 0,
                     "NodeInstance": "JpegInstance2",
+                    "PortFormat": "BLOB"
+                },
+                "DstPort": {
+                    "PortId": 0,
+                    "NodeInstance": "jpegrAggrInstanceSharp"
+                }
+            },
+            {
+                "SrcPort": {
+                    "PortId": 0,
+                    "NodeInstance": "jpegrAggrInstanceSharp",
                     "PortFormat": "BLOB"
                 },
                 "DstPort": {
@@ -405,7 +401,8 @@
             {
                 "SrcPort": {
                     "PortId": 0,
-                    "NodeInstance": "WatermarkInstance0"
+                    "NodeInstance": "WatermarkInstance0",
+                    "BufferType": "Gralloc"
                 },
                 "DstPort": {
                     "PortId": 0,

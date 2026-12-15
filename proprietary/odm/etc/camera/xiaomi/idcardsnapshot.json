@@ -89,7 +89,7 @@
                 "NodeInstance": "FilterInstance0"
             },
             {
-                "NodeName": "com.xiaomi.plugin.watermark",
+                "NodeName": "com.xiaomi.plugin.watermarkV2",
                 "NodeInstance": "WatermarkInstance0",
                 "NodeProperty":[
                     {
@@ -105,6 +105,16 @@
                     {
                         "NodePropertyName":"NodeMask",
                         "NodePropertyValue":2048
+                    }
+                ]
+            },
+            {
+                "NodeName": "com.xiaomi.plugin.virtual",
+                "NodeInstance": "virtualInstanceGainmapSplitForWatermark",
+                "NodeProperty":[
+                    {
+                         "NodePropertyName":"NodeMask",
+                         "NodePropertyValue":512
                     }
                 ]
             },
@@ -184,6 +194,16 @@
             },
             {
                 "NodeName": "com.xiaomi.plugin.gainmapPostProc",
+                "NodeInstance": "GainMapPostProcInstanceSharp",
+                "NodeProperty":[
+                    {
+                        "NodePropertyName":"NodeMask",
+                        "NodePropertyValue":128
+                    }
+                ]
+            },
+            {
+                "NodeName": "com.xiaomi.plugin.gainmapPostProc",
                 "NodeInstance": "GainMapPostProcInstance",
                 "NodeProperty":[
                     {
@@ -197,8 +217,16 @@
                 "NodeInstance": "jpegrAggrInstance"
             },
             {
+                "NodeName": "com.xiaomi.plugin.jpegrAggr",
+                "NodeInstance": "jpegrAggrInstanceSharp"
+            },
+            {
                 "NodeName": "com.xiaomi.plugin.hwjpeg",
                 "NodeInstance": "JpegInstance"
+            },
+            {
+                "NodeName": "com.xiaomi.plugin.hwjpeg",
+                "NodeInstance": "JpegInstance2"
             }
         ]
     },
@@ -370,26 +398,40 @@
                 },
                 "DstPort": {
                     "PortId": 0,
-                    "NodeInstance": "WatermarkInstance0"
+                    "NodeInstance": "WatermarkInstance0",
+                    "BufferType": "Gralloc"
                 }
             },
             {
                 "SrcPort": {
-                    "PortId": 2,
+                    "PortId": 5,
                     "NodeInstance": "WatermarkInstance0"
                 },
                 "DstPort": {
-                    "PortId": 3,
-                    "NodeInstance": "jpegrAggrInstance"
+                    "PortId": 0,
+                    "NodeInstance": "JpegInstance2",
+                    "PortFormat": "YUV420_NV12"
                 }
             },
             {
                 "SrcPort": {
-                    "PortId": 3,
-                    "NodeInstance": "WatermarkInstance0"
+                    "PortId": 0,
+                    "NodeInstance": "JpegInstance2",
+                    "PortFormat": "BLOB"
                 },
                 "DstPort": {
-                    "PortId": 4,
+                    "PortId": 0,
+                    "NodeInstance": "jpegrAggrInstanceSharp"
+                }
+            },
+            {
+                "SrcPort": {
+                    "PortId": 0,
+                    "NodeInstance": "jpegrAggrInstanceSharp",
+                    "PortFormat": "BLOB"
+                },
+                "DstPort": {
+                    "PortId": 8,
                     "NodeInstance": "jpegrAggrInstance"
                 }
             },
@@ -418,7 +460,8 @@
             {
                 "SrcPort": {
                     "PortId": 0,
-                    "NodeInstance": "WatermarkInstance0"
+                    "NodeInstance": "WatermarkInstance0",
+                    "BufferType": "Gralloc"
                 },
                 "DstPort": {
                     "PortId": 0,
@@ -552,6 +595,30 @@
                 "SrcPort": {
                     "PortId": 0,
                     "NodeInstance": "MovieEffectInstanceGainmap",
+                    "PortFormat": "Y8"
+                },
+                "DstPort": {
+                    "PortId": 0,
+                    "NodeInstance": "virtualInstanceGainmapSplitForWatermark",
+                    "PortFormat": "Y8"
+                }
+            },
+            {
+                "SrcPort": {
+                    "PortId": 0,
+                    "NodeInstance": "virtualInstanceGainmapSplitForWatermark",
+                    "PortFormat": "Y8"
+                },
+                "DstPort": {
+                    "PortId": 4,
+                    "NodeInstance": "WatermarkInstance0",
+                    "PortFormat": "Y8"
+                }
+            },
+            {
+                "SrcPort": {
+                    "PortId": 4,
+                    "NodeInstance": "WatermarkInstance0",
                     "PortFormat": "Y8"
                 },
                 "DstPort": {

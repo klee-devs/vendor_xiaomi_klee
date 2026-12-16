@@ -39193,6 +39193,7 @@ cc_prebuilt_binary {
                 "libmtkconfigutils",
                 "libmipc",
                 "liblog",
+                "libnvram",
                 "libc++",
                 "libc",
                 "libm",

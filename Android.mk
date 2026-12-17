@@ -16,7 +16,7 @@ $(call add-radio-file-sha1-checked,radio/dpm.img,3a8233c5f4ad8229846df7dda6669c5
 $(call add-radio-file-sha1-checked,radio/gpueb.img,4125d35475f543824fdf9ca621188503d8135eb2)
 $(call add-radio-file-sha1-checked,radio/gz.img,93616d922de040fe966b4c048acd933329ae5ead)
 $(call add-radio-file-sha1-checked,radio/lk.img,ae951628080e601dca7eeb43fa253ace9a929677)
-$(call add-radio-file-sha1-checked,radio/logo.img,3be6266df215b2caa139f5ab20be2a2ed5ed816d)
+$(call add-radio-file-sha1-checked,radio/logo.img,1239d9148ba32392d7f8e332e77f363ac8af48c6)
 $(call add-radio-file-sha1-checked,radio/mcf_ota.img,e1f2f059791ac58c7540e75c52e4edca3c1a72d2)
 $(call add-radio-file-sha1-checked,radio/mcupm.img,1c1506efa22ef3161125a3a1baffa9ad1029bd38)
 $(call add-radio-file-sha1-checked,radio/modem.img,4391906d29b0d33ede19f76b3031b432d8a247c0)

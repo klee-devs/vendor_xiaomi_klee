@@ -11,7 +11,7 @@ service vendor.ril-daemon-mtk /vendor/bin/hw/mtkfusionrild -l libmtk-ril.so
     group radio net_admin net_raw cache inet misc audio log readproc wakelock sdcard_r sdcard_rw system
     group bluetooth
     capabilities BLOCK_SUSPEND NET_ADMIN NET_RAW WAKE_ALARM
-    oneshot
+    restart_period 5
     disabled
 
 on property:vendor.ril.mtk=1

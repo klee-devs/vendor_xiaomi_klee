@@ -33,7 +33,7 @@ cc_prebuilt_library_shared {
                 "libfmq",
                 "libbinder_ndk",
                 "libdmabufheap",
-                "vendor.mediatek.hardware.apuware.apusys-V5-ndk",
+                "vendor.mediatek.hardware.apuware.apusys-V5-ndk-vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -68,7 +68,7 @@ cc_prebuilt_library_shared {
                 "libdmabufheap",
                 "libgralloc_extra",
                 "libnativewindow",
-                "vendor.mediatek.hardware.apuware.utils-V1-ndk",
+                "vendor.mediatek.hardware.apuware.utils-V1-ndk-vendor",
                 "libc++",
                 "libc",
                 "libm",
@@ -2284,7 +2284,7 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libbinder_ndk",
                 "libfmq",
-                "vendor.mediatek.hardware.videotelephony-V1-ndk",
+                "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
                 "libc",
                 "libutils",
                 "libcutils",
@@ -30765,7 +30765,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.mediatek.hardware.videotelephony-V1-ndk_vendor",
+    name: "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
     stem: "vendor.mediatek.hardware.videotelephony-V1-ndk",
     owner: "xiaomi",
     strip: {
@@ -39865,7 +39865,7 @@ cc_prebuilt_binary {
                 "liblog",
                 "libbase",
                 "libfmq",
-                "vendor.mediatek.hardware.videotelephony-V1-ndk",
+                "vendor.mediatek.hardware.videotelephony-V1-ndk-vendor",
                 "vendor.mediatek.hardware.videotelephony-impl",
                 "libbinder_ndk",
                 "libc++",

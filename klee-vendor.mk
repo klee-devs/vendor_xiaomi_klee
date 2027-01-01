@@ -45,6 +45,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/klee/proprietary/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/mt6899/ISP_mapping.db:$(TARGET_COPY_OUT_ODM)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/mt6899/ISP_mapping.db \
     vendor/xiaomi/klee/proprietary/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/mt6899/ISP_param.db:$(TARGET_COPY_OUT_ODM)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/default_sensor/mt6899/ISP_param.db \
     vendor/xiaomi/klee/proprietary/odm/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/mt6899/ISP_info.db:$(TARGET_COPY_OUT_ODM)/bin/crossbuild/DataSet/SQLiteModule/db/tuning_DB_aov/mt6899/ISP_info.db \
+    vendor/xiaomi/klee/proprietary/odm/data/model/realesr_ai_lite.minn:$(TARGET_COPY_OUT_ODM)/data/model/realesr_ai_lite.minn \
     vendor/xiaomi/klee/proprietary/odm/etc/1khz.wav:$(TARGET_COPY_OUT_ODM)/etc/1khz.wav \
     vendor/xiaomi/klee/proprietary/odm/etc/RES1K.wav:$(TARGET_COPY_OUT_ODM)/etc/RES1K.wav \
     vendor/xiaomi/klee/proprietary/odm/etc/barrage_v3.tflite:$(TARGET_COPY_OUT_ODM)/etc/barrage_v3.tflite \
@@ -213,6 +214,7 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/longexposurepreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/longexposurepreview.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/manualpreview.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualpreview.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/manualsnapshot.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/manualsnapshot.json \
+    vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/miaplugintrimconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miaplugintrimconfig.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/misensormodesettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/misensormodesettings.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/miviphotographerconfig.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/miviphotographerconfig.json \
     vendor/xiaomi/klee/proprietary/odm/etc/camera/xiaomi/mivisettings.json:$(TARGET_COPY_OUT_ODM)/etc/camera/xiaomi/mivisettings.json \
@@ -400,6 +402,10 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/klee/proprietary/vendor/etc/MNL_Config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/MNL_Config.xml \
     vendor/xiaomi/klee/proprietary/vendor/etc/TL_settings.json:$(TARGET_COPY_OUT_VENDOR)/etc/TL_settings.json \
     vendor/xiaomi/klee/proprietary/vendor/etc/VideoLog_dynamic.ds:$(TARGET_COPY_OUT_VENDOR)/etc/VideoLog_dynamic.ds \
+    vendor/xiaomi/klee/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.bfbs \
+    vendor/xiaomi/klee/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_configurations.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_configurations.json \
+    vendor/xiaomi/klee/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.bfbs \
+    vendor/xiaomi/klee/proprietary/vendor/etc/aidl/le_audio/aidl_audio_set_scenarios.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_audio_set_scenarios.json \
     vendor/xiaomi/klee/proprietary/vendor/etc/apdb/APDB_MT6899___W2533:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6899___W2533 \
     vendor/xiaomi/klee/proprietary/vendor/etc/apdb/APDB_MT6899___W2533_ENUM:$(TARGET_COPY_OUT_VENDOR)/etc/apdb/APDB_MT6899___W2533_ENUM \
     vendor/xiaomi/klee/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
@@ -1136,6 +1142,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.immunesystem.hook.mivi \
     com.xiaomi.immunesystem.hook.mtkhal \
     com.xiaomi.messagecenter \
+    com.xiaomi.xmxmessage2center \
     libGLES_meow \
     libMEOW_data \
     libMEOW_gift \
@@ -2181,6 +2188,7 @@ PRODUCT_PACKAGES += \
     com.xiaomi.plugin.videofilter \
     com.xiaomi.plugin.warprotate \
     com.xiaomi.plugin.watermark \
+    com.xiaomi.plugin.watermarkV2 \
     com.xiaomi.plugin.hwhalproc \
     com.xiaomi.plugin.hwproc \
     com.xiaomi.plugin.hwstream \
@@ -2258,6 +2266,7 @@ PRODUCT_PACKAGES += \
     libmialgo_ellc \
     libmialgo_sd \
     libmialgo_utils \
+    libmiocr \
     libmiphone_capture_bokeh \
     libmiphone_dualcam_depth_aideploy \
     libmismartae \
@@ -2269,6 +2278,7 @@ PRODUCT_PACKAGES += \
     libmpbase \
     libmt_mitee \
     libpaperMode \
+    libpendant_wrapper \
     libportrait_repair_apu \
     librhytheyecare \
     libsdr2hdr \
